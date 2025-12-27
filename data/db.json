@@ -1,0 +1,1405 @@
+{
+  "products": [
+    {
+      "id": 20001,
+      "name": "toned milk",
+      "category": "milk",
+      "overview": "Low-fat milk for everyday use",
+      "description": "Light and nutritious toned milk suitable for daily consumption, tea, coffee, and cooking.",
+      "in_stock": true,
+      "processing": "Skimmed → Homogenized → Pasteurized",
+      "protein": "5g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 16
+        },
+        {
+          "units": "500ml",
+          "price": 29
+        },
+        {
+          "units": "1L",
+          "price": 54
+        }
+      ]
+    },
+    {
+      "id": 20002,
+      "name": "full cream milk",
+      "category": "milk",
+      "overview": "Rich and creamy milk",
+      "description": "High-fat full cream milk that delivers rich taste and texture for desserts and beverages.",
+      "in_stock": true,
+      "processing": "Standardized → Homogenized → Pasteurized",
+      "protein": "4g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1639151082235-406d8eb262b9",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 18
+        },
+        {
+          "units": "500ml",
+          "price": 35
+        },
+        {
+          "units": "1L",
+          "price": 62
+        }
+      ]
+    },
+    {
+      "id": 20003,
+      "name": "double toned milk",
+      "category": "milk",
+      "overview": "Extra low-fat milk",
+      "description": "Double toned milk designed for calorie-conscious consumers without compromising nutrition.",
+      "in_stock": true,
+      "processing": "Double Skimmed → Pasteurized",
+      "protein": "6g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1600788907416-456578634209",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 15
+        },
+        {
+          "units": "500ml",
+          "price": 26
+        },
+        {
+          "units": "1L",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": 20004,
+      "name": "organic milk",
+      "category": "milk",
+      "overview": "Pure organic milk",
+      "description": "Organically sourced milk free from synthetic chemicals and preservatives.",
+      "in_stock": true,
+      "processing": "Organic Collection → Pasteurized",
+      "protein": "5g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 24
+        },
+        {
+          "units": "500ml",
+          "price": 42
+        },
+        {
+          "units": "1L",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": 20005,
+      "name": "buffalo milk",
+      "category": "milk",
+      "overview": "High-fat buffalo milk",
+      "description": "Thick and creamy buffalo milk with higher fat content, ideal for sweets and curd making.",
+      "in_stock": true,
+      "processing": "Filtered → Pasteurized",
+      "protein": "4g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1651840480396-8fc0d537e376",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 25
+        },
+        {
+          "units": "500ml",
+          "price": 45
+        },
+        {
+          "units": "1L",
+          "price": 80
+        }
+      ]
+    },
+    {
+      "id": 21001,
+      "name": "fresh curd",
+      "category": "curd",
+      "overview": "Thick and creamy curd",
+      "description": "Naturally set fresh curd that supports digestion and gut health.",
+      "in_stock": true,
+      "processing": "Fermented → Chilled",
+      "protein": "3g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1633383718081-22ac93e3db65",
+      "options": [
+        {
+          "units": "200ml",
+          "price": 16
+        },
+        {
+          "units": "400ml",
+          "price": 29
+        },
+        {
+          "units": "800ml",
+          "price": 54
+        }
+      ]
+    },
+    {
+      "id": 21002,
+      "name": "low fat curd",
+      "category": "curd",
+      "overview": "Healthy low-fat curd",
+      "description": "Low-fat curd suitable for diet-focused meals and daily intake.",
+      "in_stock": true,
+      "processing": "Cultured → Fermented",
+      "protein": "4g",
+      "best_seller": false,
+      "image": "https://plus.unsplash.com/premium_photo-1692287214829-a36af38d7f49",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 16
+        },
+        {
+          "units": "500ml",
+          "price": 29
+        },
+        {
+          "units": "1L",
+          "price": 54
+        }
+      ]
+    },
+    {
+      "id": 21003,
+      "name": "organic curd",
+      "category": "curd",
+      "overview": "Naturally set organic curd",
+      "description": "Organic curd prepared using traditional fermentation techniques.",
+      "in_stock": true,
+      "processing": "Organic Milk → Fermentation",
+      "protein": "3g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1572319216151-4fb52730dc68",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 18
+        },
+        {
+          "units": "500ml",
+          "price": 34
+        },
+        {
+          "units": "1L",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": 21004,
+      "name": "buffalo curd",
+      "category": "curd",
+      "overview": "Extra thick curd",
+      "description": "Rich and thick buffalo curd with a creamy mouthfeel.",
+      "in_stock": true,
+      "processing": "Buffalo Milk → Fermentation",
+      "protein": "4g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1719077519310-ecc29df7fad5",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 18
+        },
+        {
+          "units": "500ml",
+          "price": 32
+        },
+        {
+          "units": "1L",
+          "price": 60
+        }
+      ]
+    },
+    {
+      "id": 21005,
+      "name": "probiotic curd",
+      "category": "curd",
+      "overview": "Curd with added probiotics",
+      "description": "Curd enriched with probiotics to improve digestion and immunity.",
+      "in_stock": true,
+      "processing": "Cultured → Probiotic Enrichment",
+      "protein": "4g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1648912479203-1f0b8fe042fb",
+      "options": [
+        {
+          "units": "250g",
+          "price": 20
+        },
+        {
+          "units": "400g",
+          "price": 34
+        },
+        {
+          "units": "750g",
+          "price": 54
+        }
+      ]
+    },
+    {
+      "id": 22001,
+      "name": "salted butter",
+      "category": "butter",
+      "overview": "Classic salted butter",
+      "description": "Smooth and creamy salted butter perfect for cooking and spreading.",
+      "in_stock": true,
+      "processing": "Cream Separation → Churning",
+      "protein": "1g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1700440539073-c769891a9e3f",
+      "options": [
+        {
+          "units": "60g",
+          "price": 33
+        },
+        {
+          "units": "100g",
+          "price": 55
+        },
+        {
+          "units": "180g",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "id": 22002,
+      "name": "unsalted butter",
+      "category": "butter",
+      "overview": "Pure unsalted butter",
+      "description": "Unsalted butter ideal for baking and controlled seasoning.",
+      "in_stock": true,
+      "processing": "Cream Separation → Churning",
+      "protein": "1g",
+      "best_seller": false,
+      "image": "https://plus.unsplash.com/premium_photo-1699292720983-725a6bb65d8a",
+      "options": [
+        {
+          "units": "60g",
+          "price": 35
+        },
+        {
+          "units": "100g",
+          "price": 58
+        },
+        {
+          "units": "160g",
+          "price": 90
+        }
+      ]
+    },
+    {
+      "id": 22003,
+      "name": "organic butter",
+      "category": "butter",
+      "overview": "Butter from organic cream",
+      "description": "Organic butter produced from ethically sourced organic milk cream.",
+      "in_stock": true,
+      "processing": "Organic Cream → Churning",
+      "protein": "1g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d",
+      "options": [
+        {
+          "units": "60g",
+          "price": 38
+        },
+        {
+          "units": "100g",
+          "price": 65
+        },
+        {
+          "units": "180g",
+          "price": 110
+        }
+      ]
+    },
+    {
+      "id": 22004,
+      "name": "cultured butter",
+      "category": "butter",
+      "overview": "European-style butter",
+      "description": "Cultured butter with a tangy flavour and smooth texture.",
+      "in_stock": true,
+      "processing": "Cultured Cream → Churning",
+      "protein": "1g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1573812461383-e5f8b759d12e",
+      "options": [
+        {
+          "units": "60g",
+          "price": 40
+        },
+        {
+          "units": "100g",
+          "price": 70
+        },
+        {
+          "units": "160g",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "id": 22005,
+      "name": "garlic butter",
+      "category": "butter",
+      "overview": "Flavoured garlic butter",
+      "description": "Butter blended with garlic herbs, perfect for breads and grills.",
+      "in_stock": true,
+      "processing": "Butter → Garlic Blend",
+      "protein": "1g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1700158796268-4dce6729f064",
+      "options": [
+        {
+          "units": "60g",
+          "price": 42
+        },
+        {
+          "units": "100g",
+          "price": 75
+        },
+        {
+          "units": "150g",
+          "price": 99
+        }
+      ]
+    },
+    {
+      "id": 23001,
+      "name": "processed cheese slices",
+      "category": "cheese",
+      "overview": "Smooth cheese slices",
+      "description": "Convenient cheese slices ideal for sandwiches and burgers.",
+      "in_stock": true,
+      "processing": "Curdling → Processing → Aging",
+      "protein": "7g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1700612684956-2a6b996d6df7",
+      "options": [
+        {
+          "units": "100g",
+          "price": 46
+        },
+        {
+          "units": "200g",
+          "price": 85
+        },
+        {
+          "units": "300g",
+          "price": 125
+        }
+      ]
+    },
+    {
+      "id": 23002,
+      "name": "cheese cake",
+      "category": "cheese",
+      "overview": "Sharp cheese cake",
+      "description": "the best cheese cake with strong flavour and firm texture.",
+      "in_stock": true,
+      "processing": "Curdling → Aging",
+      "protein": "8g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1618160702438-9b02ab6515c9",
+      "options": [
+        {
+          "units": "100g",
+          "price": 60
+        },
+        {
+          "units": "200g",
+          "price": 120
+        },
+        {
+          "units": "300g",
+          "price": 165
+        }
+      ]
+    },
+    {
+      "id": 23003,
+      "name": "mozzarella cheese",
+      "category": "cheese",
+      "overview": "Soft mozzarella cheese",
+      "description": "Stretchy mozzarella cheese perfect for pizzas and pasta.",
+      "in_stock": true,
+      "processing": "Curd Stretching → Aging",
+      "protein": "7g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1607127368565-0fc09ac36028",
+      "options": [
+        {
+          "units": "100g",
+          "price": 58
+        },
+        {
+          "units": "200g",
+          "price": 110
+        },
+        {
+          "units": "300g",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "id": 23004,
+      "name": "cream cheese",
+      "category": "cheese",
+      "overview": "Smooth spreadable cheese",
+      "description": "Soft and creamy cheese ideal for spreads and desserts.",
+      "in_stock": true,
+      "processing": "Cream Blending → Pasteurized",
+      "protein": "6g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1624878358939-4f0ff98eb2a4",
+      "options": [
+        {
+          "units": "80g",
+          "price": 46
+        },
+        {
+          "units": "150g",
+          "price": 95
+        },
+        {
+          "units": "225g",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "id": 23005,
+      "name": "parmesan cheese",
+      "category": "cheese",
+      "overview": "Hard aged cheese",
+      "description": "Finely aged parmesan cheese with bold and nutty flavour.",
+      "in_stock": true,
+      "processing": "Aging → Hardening",
+      "protein": "9g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1754652327423-4e71f0d71b25",
+      "options": [
+        {
+          "units": "80g",
+          "price": 70
+        },
+        {
+          "units": "150g",
+          "price": 140
+        },
+        {
+          "units": "225g",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "id": 24001,
+      "name": "fresh paneer",
+      "category": "paneer",
+      "overview": "Soft cottage cheese",
+      "description": "Fresh paneer with soft texture, ideal for Indian dishes.",
+      "in_stock": true,
+      "processing": "Milk Curdling → Pressing",
+      "protein": "10g",
+      "best_seller": true,
+      "image": "https://media.istockphoto.com/id/2209167127/photo/indian-paneer-cheese-made-from-fresh-milk-and-lemon-juice-on-grey-background-copy-space.webp?a=1&b=1&s=612x612&w=0&k=20&c=PAn7GuHgdN5S4hlXW2lQcUV-OGegD5GuLyvKf-fsr4E=",
+      "options": [
+        {
+          "units": "120g",
+          "price": 50
+        },
+        {
+          "units": "200g",
+          "price": 95
+        },
+        {
+          "units": "300g",
+          "price": 145
+        }
+      ]
+    },
+    {
+      "id": 24002,
+      "name": "low fat paneer",
+      "category": "paneer",
+      "overview": "Protein-rich paneer",
+      "description": "Low fat paneer designed for high-protein diets.",
+      "in_stock": true,
+      "processing": "Skim Milk → Curdling",
+      "protein": "12g",
+      "best_seller": false,
+      "image": "https://media.istockphoto.com/id/1210307314/photo/homemade-indian-paneer-cheese-made-from-fresh-milk-and-lemon-juice-diced-in-a-wooden-bowl-on.webp?a=1&b=1&s=612x612&w=0&k=20&c=lxl09yuBFdNixpBtfraw3FR9Z1TMzohRVTKj5nDcFdY=",
+      "options": [
+        {
+          "units": "100g",
+          "price": 46
+        },
+        {
+          "units": "200g",
+          "price": 95
+        },
+        {
+          "units": "275g",
+          "price": 130
+        }
+      ]
+    },
+    {
+      "id": 24003,
+      "name": "organic paneer",
+      "category": "paneer",
+      "overview": "Organic farm paneer",
+      "description": "Paneer made from certified organic milk with rich flavour.",
+      "in_stock": true,
+      "processing": "Organic Milk → Curdling",
+      "protein": "11g",
+      "best_seller": false,
+      "image": "https://media.istockphoto.com/id/464765760/photo/cutting-paneer-into-pieces.webp?a=1&b=1&s=612x612&w=0&k=20&c=QNJ3G86tx0P-J8xonege3k_bFOGdpvilas_r71xfV98=",
+      "options": [
+        {
+          "units": "100g",
+          "price": 56
+        },
+        {
+          "units": "200g",
+          "price": 105
+        },
+        {
+          "units": "300g",
+          "price": 150
+        }
+      ]
+    },
+    {
+      "id": 24004,
+      "name": "smoked paneer",
+      "category": "paneer",
+      "overview": "Smoked paneer cubes",
+      "description": "Lightly smoked paneer with a unique aroma and flavour.",
+      "in_stock": true,
+      "processing": "Curdling → Smoking",
+      "protein": "10g",
+      "best_seller": false,
+      "image": "https://media.istockphoto.com/id/1460543157/photo/fry-pepper-paneer.webp?a=1&b=1&s=612x612&w=0&k=20&c=Z1O8AOPgCvMoHhA64nCyJxi2OcqKj4xGX2jR2as1SnI=",
+      "options": [
+        {
+          "units": "100g",
+          "price": 65
+        },
+        {
+          "units": "200g",
+          "price": 125
+        },
+        {
+          "units": "300g",
+          "price": 180
+        }
+      ]
+    },
+    {
+      "id": 26001,
+      "name": "chocolate flavored milk",
+      "category": "flavored milk",
+      "overview": "Rich chocolate milk",
+      "description": "Creamy chocolate flavored milk made with real cocoa for a rich and satisfying taste.",
+      "in_stock": true,
+      "processing": "Milk Blending → Cocoa Mixing → Pasteurized",
+      "protein": "6g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1622971157199-3acf98f06b53",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 24
+        },
+        {
+          "units": "250ml",
+          "price": 45
+        },
+        {
+          "units": "400ml",
+          "price": 75
+        }
+      ]
+    },
+    {
+      "id": 26002,
+      "name": "strawberry flavored milk",
+      "category": "flavored milk",
+      "overview": "Sweet strawberry milk",
+      "description": "Delicious strawberry flavored milk with a fruity and refreshing taste.",
+      "in_stock": true,
+      "processing": "Milk Blending → Fruit Flavoring → Pasteurized",
+      "protein": "5g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 20
+        },
+        {
+          "units": "250ml",
+          "price": 40
+        },
+        {
+          "units": "400ml",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": 26003,
+      "name": "vanilla flavored milk",
+      "category": "flavored milk",
+      "overview": "Smooth vanilla milk",
+      "description": "Light and smooth vanilla flavored milk made with natural vanilla essence.",
+      "in_stock": true,
+      "processing": "Milk Blending → Vanilla Infusion → Pasteurized",
+      "protein": "5g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1600788907416-456578634209",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 20
+        },
+        {
+          "units": "250ml",
+          "price": 36
+        },
+        {
+          "units": "400ml",
+          "price": 70
+        }
+      ]
+    },
+    {
+      "id": 26004,
+      "name": "badam flavored milk",
+      "category": "flavored milk",
+      "overview": "Traditional badam milk",
+      "description": "Nutritious badam flavored milk enriched with almond extracts.",
+      "in_stock": true,
+      "processing": "Milk Blending → Almond Infusion → Pasteurized",
+      "protein": "6g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1680901106907-3374ffaa25c6",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 24
+        },
+        {
+          "units": "250ml",
+          "price": 45
+        },
+        {
+          "units": "400ml",
+          "price": 75
+        }
+      ]
+    },
+    {
+      "id": 26005,
+      "name": "rose flavored milk",
+      "category": "flavored milk",
+      "overview": "Fragrant rose milk",
+      "description": "Refreshing rose flavored milk with a mild floral sweetness.",
+      "in_stock": true,
+      "processing": "Milk Blending → Rose Syrup Mixing → Pasteurized",
+      "protein": "5g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1650420367441-b8fac2062869",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 20
+        },
+        {
+          "units": "250ml",
+          "price": 35
+        },
+        {
+          "units": "400ml",
+          "price": 65
+        }
+      ]
+    },
+    {
+      "id": 26007,
+      "name": "coffee flavored milk",
+      "category": "flavored milk",
+      "overview": "Coffee infused milk",
+      "description": "Chilled coffee flavored milk with a smooth caffeine kick.",
+      "in_stock": true,
+      "processing": "Milk Blending → Coffee Infusion → Pasteurized",
+      "protein": "6g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1625126625120-11f3de454f5a",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 20
+        },
+        {
+          "units": "250ml",
+          "price": 40
+        },
+        {
+          "units": "400ml",
+          "price": 75
+        }
+      ]
+    },
+    {
+      "id": 26008,
+      "name": "kesar flavored milk",
+      "category": "flavored milk",
+      "overview": "Premium kesar milk",
+      "description": "Rich and aromatic kesar flavored milk infused with saffron.",
+      "in_stock": true,
+      "processing": "Milk Blending → Saffron Infusion → Pasteurized",
+      "protein": "6g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba",
+      "options": [
+        {
+          "units": "120ml",
+          "price": 24
+        },
+        {
+          "units": "250ml",
+          "price": 45
+        },
+        {
+          "units": "400ml",
+          "price": 75
+        }
+      ]
+    },
+    {
+      "id": 25001,
+      "name": "vanilla ice cream",
+      "category": "ice cream",
+      "overview": "Classic vanilla ice cream",
+      "description": "Smooth and creamy vanilla ice cream made with real vanilla extract.",
+      "in_stock": true,
+      "processing": "Milk Blending → Freezing → Churning",
+      "protein": "4g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1690440686714-c06a56a1511c",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 60
+        },
+        {
+          "units": "500ml",
+          "price": 120
+        },
+        {
+          "units": "1l",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "id": 25002,
+      "name": "chocolate ice cream",
+      "category": "ice cream",
+      "overview": "Rich chocolate delight",
+      "description": "Creamy chocolate ice cream made with premium cocoa for deep flavour.",
+      "in_stock": true,
+      "processing": "Cocoa Blending → Freezing → Churning",
+      "protein": "4g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1576506295286-5cda18df43e7",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 68
+        },
+        {
+          "units": "500ml",
+          "price": 130
+        },
+        {
+          "units": "1l",
+          "price": 205
+        }
+      ]
+    },
+    {
+      "id": 25003,
+      "name": "strawberry ice cream",
+      "category": "ice cream",
+      "overview": "Fruity strawberry ice cream",
+      "description": "Refreshing strawberry ice cream made with real fruit pulp.",
+      "in_stock": true,
+      "processing": "Fruit Blending → Freezing → Churning",
+      "protein": "3g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1496533141630-d6731a403292",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 66
+        },
+        {
+          "units": "500ml",
+          "price": 125
+        },
+        {
+          "units": "750ml",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "id": 25004,
+      "name": "butterscotch ice cream",
+      "category": "ice cream",
+      "overview": "Crunchy butterscotch flavour",
+      "description": "Creamy butterscotch ice cream with caramel crunch bits.",
+      "in_stock": true,
+      "processing": "Caramel Blending → Freezing → Churning",
+      "protein": "4g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 70
+        },
+        {
+          "units": "500ml",
+          "price": 135
+        },
+        {
+          "units": "750ml",
+          "price": 200
+        }
+      ]
+    },
+    {
+      "id": 25005,
+      "name": "mango ice cream",
+      "category": "ice cream",
+      "overview": "Seasonal mango treat",
+      "description": "Rich mango ice cream prepared using real mango pulp.",
+      "in_stock": true,
+      "processing": "Mango Pulp Mixing → Freezing → Churning",
+      "protein": "3g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 75
+        },
+        {
+          "units": "500ml",
+          "price": 140
+        },
+        {
+          "units": "1l",
+          "price": 260
+        }
+      ]
+    },
+    {
+      "id": 25007,
+      "name": "pistachio ice cream",
+      "category": "ice cream",
+      "overview": "Nutty pistachio flavour",
+      "description": "Premium pistachio ice cream with roasted nut flavour.",
+      "in_stock": true,
+      "processing": "Nut Paste Blending → Freezing → Churning",
+      "protein": "5g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1534706936160-d5ee67737249",
+      "options": [
+        {
+          "units": "250ml",
+          "price": 80
+        },
+        {
+          "units": "500ml",
+          "price": 160
+        },
+        {
+          "units": "750ml",
+          "price": 240
+        }
+      ]
+    },
+    {
+      "id": 25008,
+      "name": "kulfi ice cream",
+      "category": "ice cream",
+      "overview": "Traditional Indian kulfi",
+      "description": "Dense and creamy kulfi ice cream flavored with cardamom and nuts.",
+      "in_stock": true,
+      "processing": "Milk Reduction → Freezing → Moulding",
+      "protein": "5g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1669905375045-990742dc0ca4",
+      "options": [
+        {
+          "units": "100ml",
+          "price": 50
+        },
+        {
+          "units": "200ml",
+          "price": 100
+        },
+        {
+          "units": "300ml",
+          "price": 140
+        }
+      ]
+    },
+    {
+      "id": 28001,
+      "name": "fresh cream",
+      "category": "pure",
+      "overview": "Thick fresh cream",
+      "description": "Rich and smooth fresh cream suitable for desserts and gravies.",
+      "in_stock": true,
+      "processing": "Cream Separation → Pasteurized",
+      "protein": "2g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1695028377618-7bd6aad7bb70",
+      "options": [
+        {
+          "units": "100ml",
+          "price": 50
+        },
+        {
+          "units": "200ml",
+          "price": 90
+        },
+        {
+          "units": "300ml",
+          "price": 135
+        }
+      ]
+    },
+    {
+      "id": 28002,
+      "name": "whipping cream",
+      "category": "pure",
+      "overview": "Cream for whipping",
+      "description": "Light whipping cream ideal for cakes, pastries, and desserts.",
+      "in_stock": true,
+      "processing": "Fat Standardization → Pasteurized",
+      "protein": "2g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1594794213483-893972130140",
+      "options": [
+        {
+          "units": "100ml",
+          "price": 60
+        },
+        {
+          "units": "200ml",
+          "price": 110
+        },
+        {
+          "units": "300ml",
+          "price": 160
+        }
+      ]
+    },
+    {
+      "id": 29001,
+      "name": "classic buttermilk",
+      "category": "pure",
+      "overview": "Refreshing spiced buttermilk",
+      "description": "Traditional buttermilk blended with mild spices for cooling and digestion.",
+      "in_stock": true,
+      "processing": "Curd Dilution → Spicing → Chilling",
+      "protein": "2g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1630409346699-79481a79db52",
+      "options": [
+        {
+          "units": "100ml",
+          "price": 20
+        },
+        {
+          "units": "200ml",
+          "price": 35
+        },
+        {
+          "units": "300ml",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": 30001,
+      "name": "sweet lassi",
+      "category": "pure",
+      "overview": "Classic sweet lassi",
+      "description": "Traditional sweet lassi made from fresh curd, lightly sweetened and chilled.",
+      "in_stock": true,
+      "processing": "Curd Blending → Sweetening → Chilling",
+      "protein": "4g",
+      "best_seller": true,
+      "image": "https://media.istockphoto.com/id/1142967833/photo/lassi_01.webp?a=1&b=1&s=612x612&w=0&k=20&c=m52iGRXk3B0ZBbPsMu6DiN5gttN9Vq0v0sHtdL2fhaA=",
+      "options": [
+        {
+          "units": "100ml",
+          "price": 20
+        },
+        {
+          "units": "200ml",
+          "price": 35
+        },
+        {
+          "units": "300ml",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": 27001,
+      "name": "cow ghee",
+      "category": "pure",
+      "overview": "Pure cow ghee",
+      "description": "Traditional cow ghee made using slow-cooking methods for rich aroma and taste.",
+      "in_stock": true,
+      "processing": "Butter Clarification → Filtration",
+      "protein": "0g",
+      "best_seller": true,
+      "image": "https://images.unsplash.com/photo-1707424124274-689499bbe5e9",
+      "options": [
+        {
+          "units": "120g",
+          "price": 130
+        },
+        {
+          "units": "250g",
+          "price": 280
+        },
+        {
+          "units": "400g",
+          "price": 500
+        }
+      ]
+    },
+    {
+      "id": 27002,
+      "name": "buffalo ghee",
+      "category": "pure",
+      "overview": "Rich buffalo ghee",
+      "description": "High-fat buffalo ghee with deep flavour, ideal for sweets and cooking.",
+      "in_stock": true,
+      "processing": "Butter Clarification → Filtration",
+      "protein": "0g",
+      "best_seller": false,
+      "image": "https://images.unsplash.com/photo-1707424963059-6a7a559cae28",
+      "options": [
+        {
+          "units": "120g",
+          "price": 140
+        },
+        {
+          "units": "250g",
+          "price": 290
+        },
+        {
+          "units": "400g",
+          "price": 530
+        }
+      ]
+    },
+    {
+      "id": 27003,
+      "name": "organic ghee",
+      "category": "pure",
+      "overview": "Organic farm ghee",
+      "description": "Organic ghee prepared from grass-fed cow milk with traditional techniques.",
+      "in_stock": true,
+      "processing": "Organic Butter → Clarification",
+      "protein": "0g",
+      "best_seller": true,
+      "image": "https://plus.unsplash.com/premium_photo-1675171528228-b88499ea7c77",
+      "options": [
+        {
+          "units": "120g",
+          "price": 150
+        },
+        {
+          "units": "250g",
+          "price": 320
+        },
+        {
+          "units": "400g",
+          "price": 600
+        }
+      ]
+    },
+    {
+      "id": 41001,
+      "name": "pudding",
+      "category": "milk",
+      "overview": "sweet creamy dessert",
+      "image": "https://images.unsplash.com/photo-1702728109878-c61a98d80491",
+      "options": [
+        {
+          "units": "200ml",
+          "price": 120
+        },
+        {
+          "units": "500ml",
+          "price": 250
+        }
+      ]
+    },
+    {
+      "id": 41002,
+      "name": "milk powder",
+      "category": "milk",
+      "overview": "instant milk with water",
+      "image": "https://plus.unsplash.com/premium_photo-1726594282142-9f8fa8132550",
+      "options": [
+        {
+          "units": "250g",
+          "price": 60
+        },
+        {
+          "units": "500g",
+          "price": 115
+        }
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "cartList": [
+        {
+          "productId": 20003,
+          "selectedOption": {
+            "units": "250ml",
+            "price": 15
+          }
+        },
+        {
+          "productId": 22002,
+          "selectedOption": {
+            "units": "160g",
+            "price": 90
+          }
+        }
+      ],
+      "amount_paid": 105,
+      "quantity": 2,
+      "user": {
+        "name": "ghost",
+        "email": "gun@mail.com",
+        "id": 2
+      },
+      "id": 1
+    },
+    {
+      "cartList": [
+        {
+          "productId": 22001,
+          "selectedOption": {
+            "units": "180g",
+            "price": 99
+          }
+        },
+        {
+          "productId": 23002,
+          "selectedOption": {
+            "units": "300g",
+            "price": 165
+          }
+        }
+      ],
+      "amount_paid": 264,
+      "quantity": 2,
+      "user": {
+        "name": "zack",
+        "email": "zack@mail.com",
+        "id": 3
+      },
+      "id": 2
+    },
+    {
+      "cartList": [
+        {
+          "productId": 22005,
+          "selectedOption": {
+            "units": "150g",
+            "price": 99
+          }
+        },
+        {
+          "productId": 24004,
+          "selectedOption": {
+            "units": "300g",
+            "price": 180
+          }
+        }
+      ],
+      "amount_paid": 279,
+      "quantity": 2,
+      "user": {
+        "name": "zack",
+        "email": "zack@mail.com",
+        "id": 3
+      },
+      "id": 3
+    },
+    {
+      "cartList": [
+        {
+          "productId": 26002,
+          "selectedOption": {
+            "units": "400ml",
+            "price": 70
+          }
+        },
+        {
+          "productId": 25005,
+          "selectedOption": {
+            "units": "1l",
+            "price": 260
+          }
+        },
+        {
+          "productId": 41001,
+          "selectedOption": {
+            "units": "500ml",
+            "price": 250
+          }
+        }
+      ],
+      "amount_paid": 580,
+      "quantity": 3,
+      "user": {
+        "name": "koushik",
+        "email": "koushik@mail.com",
+        "id": 1
+      },
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "email": "koushik@mail.com",
+      "password": "$2a$10$JOh935xVaAO4VgHW.zVEoeoEuH0jlDfcOdpTwefx.jVcuMm984gm2",
+      "name": "koushik",
+      "id": 1,
+      "role": "admin",
+      "wishlist": [
+        21001,
+        23004
+      ],
+      "cart": [
+        {
+          "productId": 22002,
+          "selectedOption": {
+            "units": "160g",
+            "price": 90
+          }
+        },
+        {
+          "productId": 26005,
+          "selectedOption": {
+            "units": "400ml",
+            "price": 65
+          }
+        }
+      ],
+      "total": 155
+    },
+    {
+      "email": "gun@mail.com",
+      "password": "$2a$10$kG.qH6LjIMDHugl4xV6kTuwwA5M6s.eh2enIGvR4V999CMCU.AVpC",
+      "name": "ghost",
+      "id": 2,
+      "wishlist": [
+        23003,
+        21003
+      ],
+      "cart": [
+        {
+          "productId": 25001,
+          "selectedOption": {
+            "units": "500ml",
+            "price": 120
+          }
+        },
+        {
+          "productId": 26008,
+          "selectedOption": {
+            "units": "250ml",
+            "price": 45
+          }
+        }
+      ],
+      "total": 165
+    },
+    {
+      "email": "zack@mail.com",
+      "password": "$2a$10$KtLN/MSB5bma7a14voRH5uw6sRR1KSlYOVYkBvvZEQKJgT.sBiVO.",
+      "name": "zack",
+      "id": 3,
+      "wishlist": [
+        20004,
+        21001
+      ],
+      "cart": [
+        {
+          "productId": 26002,
+          "selectedOption": {
+            "units": "400ml",
+            "price": 70
+          }
+        },
+        {
+          "productId": 25002,
+          "selectedOption": {
+            "units": "500ml",
+            "price": 130
+          }
+        }
+      ],
+      "total": 200
+    }
+  ]
+}
